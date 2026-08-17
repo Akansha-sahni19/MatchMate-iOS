@@ -1,0 +1,96 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* MatchMateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* MatchMateApp.swift */; };
+		A10000000000000000000002 /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* Profile.swift */; };
+		A10000000000000000000003 /* RandomUserAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* RandomUserAPI.swift */; };
+		A10000000000000000000004 /* ProfileRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* ProfileRecord.swift */; };
+		A10000000000000000000005 /* ProfileRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* ProfileRepository.swift */; };
+		A10000000000000000000006 /* ProfilesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* ProfilesViewModel.swift */; };
+		A10000000000000000000007 /* DecisionButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* DecisionButtons.swift */; };
+		A10000000000000000000008 /* ProfileCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* ProfileCardView.swift */; };
+		A10000000000000000000009 /* ProfilesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* ProfilesListView.swift */; };
+		A10000000000000000000010 /* ProfileDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* ProfileDetailView.swift */; };
+		A10000000000000000000011 /* ProfilesViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* ProfilesViewModelTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A50000000000000000000001 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = A90000000000000000000001 /* Project object */; proxyType = 1; remoteGlobalIDString = A80000000000000000000001; remoteInfo = MatchMate; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* MatchMateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchMateApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* RandomUserAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RandomUserAPI.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* ProfileRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileRecord.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* ProfileRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileRepository.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* ProfilesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilesViewModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* DecisionButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecisionButtons.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* ProfileCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileCardView.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* ProfilesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilesListView.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* ProfileDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileDetailView.swift; sourceTree = "<group>"; };
+		A20000000000000000000011 /* ProfilesViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilesViewModelTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000012 /* MatchMate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MatchMate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000013 /* MatchMateTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MatchMateTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A60000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A60000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A30000000000000000000001 = {isa = PBXGroup; children = (A30000000000000000000002 /* MatchMate */, A30000000000000000000006 /* MatchMateTests */, A30000000000000000000007 /* Products */); sourceTree = "<group>"; };
+		A30000000000000000000002 /* MatchMate */ = {isa = PBXGroup; children = (A30000000000000000000003 /* App */, A30000000000000000000004 /* Domain */, A30000000000000000000005 /* Data */, A30000000000000000000008 /* Presentation */); path = MatchMate; sourceTree = "<group>"; };
+		A30000000000000000000003 /* App */ = {isa = PBXGroup; children = (A20000000000000000000001 /* MatchMateApp.swift */); path = App; sourceTree = "<group>"; };
+		A30000000000000000000004 /* Domain */ = {isa = PBXGroup; children = (A20000000000000000000002 /* Profile.swift */); path = Domain; sourceTree = "<group>"; };
+		A30000000000000000000005 /* Data */ = {isa = PBXGroup; children = (A20000000000000000000003 /* RandomUserAPI.swift */, A20000000000000000000004 /* ProfileRecord.swift */, A20000000000000000000005 /* ProfileRepository.swift */); path = Data; sourceTree = "<group>"; };
+		A30000000000000000000006 /* MatchMateTests */ = {isa = PBXGroup; children = (A20000000000000000000011 /* ProfilesViewModelTests.swift */); path = MatchMateTests; sourceTree = "<group>"; };
+		A30000000000000000000007 /* Products */ = {isa = PBXGroup; children = (A20000000000000000000012 /* MatchMate.app */, A20000000000000000000013 /* MatchMateTests.xctest */); name = Products; sourceTree = "<group>"; };
+		A30000000000000000000008 /* Presentation */ = {isa = PBXGroup; children = (A20000000000000000000006 /* ProfilesViewModel.swift */, A20000000000000000000007 /* DecisionButtons.swift */, A20000000000000000000008 /* ProfileCardView.swift */, A20000000000000000000009 /* ProfilesListView.swift */, A20000000000000000000010 /* ProfileDetailView.swift */); path = Presentation; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A80000000000000000000001 /* MatchMate */ = {isa = PBXNativeTarget; buildConfigurationList = A70000000000000000000001 /* Build configuration list for PBXNativeTarget "MatchMate" */; buildPhases = (A60000000000000000000001 /* Frameworks */, A40000000000000000000001 /* Sources */, A40000000000000000000002 /* Resources */); buildRules = (); dependencies = (); name = MatchMate; productName = MatchMate; productReference = A20000000000000000000012 /* MatchMate.app */; productType = "com.apple.product-type.application"; };
+		A80000000000000000000002 /* MatchMateTests */ = {isa = PBXNativeTarget; buildConfigurationList = A70000000000000000000002 /* Build configuration list for PBXNativeTarget "MatchMateTests" */; buildPhases = (A60000000000000000000002 /* Frameworks */, A40000000000000000000003 /* Sources */); buildRules = (); dependencies = (A50000000000000000000002 /* PBXTargetDependency */); name = MatchMateTests; productName = MatchMateTests; productReference = A20000000000000000000013 /* MatchMateTests.xctest */; productType = "com.apple.product-type.bundle.unit-test"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A90000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = { LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = { A80000000000000000000001 = { CreatedOnToolsVersion = 16.0; }; A80000000000000000000002 = { CreatedOnToolsVersion = 16.0; TestTargetID = A80000000000000000000001; }; }; }; buildConfigurationList = A70000000000000000000003 /* Build configuration list for PBXProject "MatchMate" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = A30000000000000000000001; productRefGroup = A30000000000000000000007 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (A80000000000000000000001 /* MatchMate */, A80000000000000000000002 /* MatchMateTests */); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A40000000000000000000002 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A40000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001 /* MatchMateApp.swift in Sources */, A10000000000000000000002 /* Profile.swift in Sources */, A10000000000000000000003 /* RandomUserAPI.swift in Sources */, A10000000000000000000004 /* ProfileRecord.swift in Sources */, A10000000000000000000005 /* ProfileRepository.swift in Sources */, A10000000000000000000006 /* ProfilesViewModel.swift in Sources */, A10000000000000000000007 /* DecisionButtons.swift in Sources */, A10000000000000000000008 /* ProfileCardView.swift in Sources */, A10000000000000000000009 /* ProfilesListView.swift in Sources */, A10000000000000000000010 /* ProfileDetailView.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+		A40000000000000000000003 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000011 /* ProfilesViewModelTests.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A50000000000000000000002 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A80000000000000000000001 /* MatchMate */; targetProxy = A50000000000000000000001 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A70000000000000000000010 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_OPTIMIZATION_LEVEL = 0; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		A70000000000000000000011 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; GCC_C_LANGUAGE_STANDARD = gnu17; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+		A70000000000000000000012 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = ""; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = MatchMate; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.matchmate.assignment; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		A70000000000000000000013 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_APPICON_NAME = ""; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = MatchMate; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.matchmate.assignment; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+		A70000000000000000000014 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { BUNDLE_LOADER = "$(TEST_HOST)"; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.matchmate.assignment.tests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MatchMate.app/MatchMate"; }; name = Debug; };
+		A70000000000000000000015 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { BUNDLE_LOADER = "$(TEST_HOST)"; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = com.matchmate.assignment.tests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MatchMate.app/MatchMate"; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A70000000000000000000001 /* Build configuration list for PBXNativeTarget "MatchMate" */ = {isa = XCConfigurationList; buildConfigurations = (A70000000000000000000012 /* Debug */, A70000000000000000000013 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A70000000000000000000002 /* Build configuration list for PBXNativeTarget "MatchMateTests" */ = {isa = XCConfigurationList; buildConfigurations = (A70000000000000000000014 /* Debug */, A70000000000000000000015 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A70000000000000000000003 /* Build configuration list for PBXProject "MatchMate" */ = {isa = XCConfigurationList; buildConfigurations = (A70000000000000000000010 /* Debug */, A70000000000000000000011 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = A90000000000000000000001 /* Project object */;
+}
